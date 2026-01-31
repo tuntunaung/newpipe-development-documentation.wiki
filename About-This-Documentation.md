@@ -38,6 +38,8 @@ This page sets the context for all other documentation pages and helps contribut
 
 ---
 
+## Screenshot Example
+
 ![NewPipe Documentation Homepage](https://github.com/tuntunaung/newpipe-development-documentation/blob/main/docs/images/about-docs-homepage.png)
 *Figure 1: The NewPipe documentation main page and sidebar navigation*
 
