@@ -71,9 +71,8 @@ Images used in documentation are stored in dedicated folders, typically under `d
 - Common formats: PNG, JPG, SVG
 - Images are referenced in Markdown files
 
-Example:
-```markdown
-![Documentation Workflow](images/workflow-diagram.png)
+![Repository Structure Diagram](https://github.com/tuntunaung/newpipe-development-documentation/blob/main/docs/images/repo-structure-diagram.png)
+*Figure: Visual representation of the NewPipe documentation repository structure*
 ```
 
 ---
