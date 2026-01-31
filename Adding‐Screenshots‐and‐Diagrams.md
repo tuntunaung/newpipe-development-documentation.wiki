@@ -1,9 +1,6 @@
-# Adding Screenshots and Diagrams
-
 **Topic Type:** Task  
 
 [← Back to Home](Home)  
-[← Previous: Reference Page](Reference-Page)
 
 ---
 
@@ -77,5 +74,4 @@ mkdocs serve
 
 ## Navigation
 - [← Back to Home](Home)  
-- [← Previous: Reference Page](Reference-Page)  
-- [Next: API Documentation Example →](API-Documentation-Example)
+- [Next: API Documentation Example →](API-Documentation-Example)"
