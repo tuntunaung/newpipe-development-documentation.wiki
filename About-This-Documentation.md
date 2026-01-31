@@ -45,6 +45,10 @@ This page sets the context for all other documentation pages and helps contribut
 
 ## Notes
 
-Each topic will have step-by-step instructions, screenshots, and diagrams where appropriate.
+- Each topic will have step-by-step instructions, screenshots, and diagrams where appropriate.  
+- This page serves as the entry point for all new contributors, so clarity and accessibility are key.  
 
-This page serves as the entry point for all new contributors, so clarity and accessibility are key.
+---
+
+## Navigation
+- [← Back to Home](Home)
