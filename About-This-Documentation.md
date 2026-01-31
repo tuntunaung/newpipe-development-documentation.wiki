@@ -30,6 +30,10 @@ Maintainers looking to understand how documentation updates are built and deploy
 | [Glossary of Terms & Tools](Glossary-of-Terms-and-Tools) | Concept / Reference | Definitions of GitHub, Markdown, MkDocs, CI/CD, and workflow. |
 | [Example Documentation Contribution Walkthrough](Example-Documentation-Contribution-Walkthrough) | Task | Step-by-step guide from page creation to merged PR. |
 
+![NewPipe Documentation Homepage](https://github.com/tuntunaung/newpipe-development-documentation/blob/main/docs/images/about-docs-homepage.png)
+*Figure 1: The NewPipe documentation main page and sidebar navigation*
+
+
 ## Notes
 
 Each topic will have step-by-step instructions, screenshots, and diagrams where appropriate.
