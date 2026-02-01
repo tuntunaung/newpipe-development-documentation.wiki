@@ -1,56 +1,26 @@
-# About This Documentation
+# Welcome to NewPipe Documentation
 
-**Topic Type:** Concept
+This wiki provides all the resources you need to contribute to NewPipe’s documentation. Follow the sections below in order to get started and make contributions effectively.
 
----
+## Overview of Sections
 
-## Purpose
-
-The “About This Documentation” page explains how the NewPipe documentation is structured, maintained, and contributed to. It helps new contributors understand the workflow and tools used to create and update documentation.
-
-This page sets the context for all other documentation pages and helps contributors know what to read first, what tools to install, and how to make changes safely.
-
----
-
-## Target Audience
-
-- Developers, contributors, and open-source activists who want to write or improve NewPipe documentation.  
-- Contributors with some coding experience (Git, Markdown) but new to MkDocs or documentation workflows.  
-- Maintainers looking to understand how documentation updates are built and deployed.
-
----
-
-## Overview of Topics Covered
-
-| Topic | Type | Description |
-|-------|------|-------------|
-| [Setting Up Your Local Documentation Environment](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Setting-Up-Your-Local-Documentation-Environment) | Task | Clone the repository, install Git, and prepare your system. |
-| [Installing MkDocs](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Installing-MkDocs) | Task | Step-by-step installation instructions for Windows, Mac, and Linux. |
-| [Creating and Editing Markdown Files](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Creating-and-Editing-Markdown-Files) | Task | Learn to create and format Markdown pages for NewPipe. |
-| [Previewing Documentation Locally](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Previewing-Documentation-Locally) | Task | How to run `mkdocs serve` and see your changes in a browser. |
-| [Configuring MkDocs for NewPipe](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Configuring-MkDocs-for-NewPipe) | Task | Understanding `mkdocs.yml` and theme settings. |
-| [Adding Screenshots and Diagrams](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Adding-Screenshots-and-Diagrams) | Task | How to include visuals in your documentation. |
-| [Deploying Documentation to GitHub Pages](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Deploying-Documentation-to-GitHub-Pages) | Task | Publish documentation using `mkdocs gh-deploy`. |
-| [MkDocs Syntax & Configuration Reference](https://github.com/tuntunaung/newpipe-development-documentation/wiki/MkDocs-Syntax-&-Configuration-Reference) | Reference | Detailed reference for commands, configuration keys, and folder structure. |
-| [Troubleshooting Common MkDocs Errors](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Troubleshooting-Common-MkDocs-Errors) | Task / Tips | Fix common errors during build or deployment. |
-| [Glossary of Terms & Tools](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Glossary-of-Terms-&-Tools) | Concept / Reference | Definitions of GitHub, Markdown, MkDocs, CI/CD, and workflow. |
-| [Example Documentation Contribution Walkthrough](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Example-Documentation-Contribution-Walkthrough) | Task | Step-by-step guide from page creation to merged PR. |
+1. [About This Documentation](About-This-Documentation) – Learn the purpose and audience of this documentation.
+2. [Setting Up Your Local Documentation](Setting-Up-Your-Local-Documentation) – Prepare your environment for editing.
+3. [Installing MkDocs](Installing-MkDocs) – Step-by-step installation instructions.
+4. [Previewing Documentation Changes](Previewing-Documentation-Changes) – Run MkDocs locally to see your edits.
+5. [Editing Documentation Pages](Editing-Documentation-Pages) – Create and format Markdown files.
+6. [Add Screenshots and Diagrams](Add-Screenshots-and-Diagrams) – Include visuals in your documentation.
+7. [Documentation Repository Structure](Documentation-Repository-Structure) – Understand folders, files, and workflow.
+8. [How NewPipe Documentation Works](How-NewPipe-Documentation-Works) – Overview of contribution process.
+9. [API Documentation Example](API-Documentation-Example) – Example of documenting an API.
+10. [Reference Page](Reference-Page) – Syntax and configuration references.
+11. [Submitting Documentation Changes](Submtting-Documentation-Changes) – How to contribute your edits via pull requests.
+12. [Video Tutorial](Video-Tutorial) – Watch a step-by-step guide for contributing.
 
 ---
 
-## Screenshot Example
+### Tips for New Contributors
 
-![NewPipe Documentation Homepage](https://github.com/tuntunaung/newpipe-development-documentation/blob/main/docs/images/about-docs-homepage.png)
-*Figure 1: The NewPipe documentation main page and sidebar navigation*
-
----
-
-## Notes
-
-- Each topic will have step-by-step instructions, screenshots, and diagrams where appropriate.  
-- This page serves as the entry point for all new contributors, so clarity and accessibility are key.  
-
----
-
-## Navigation
-- [← Back to Home](Home)
+- Always **preview your edits** before committing.
+- Use **relative wiki links** when linking to other pages.
+- Check the **Reference Page** if unsure about formatting or MkDocs syntax.
