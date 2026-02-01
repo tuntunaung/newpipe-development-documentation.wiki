@@ -7,7 +7,7 @@ This wiki provides all the resources you need to contribute to NewPipe’s docum
 | Page | Type | Description |
 |------|------|-------------|
 | [Setting Up Your Local Documentation Environment](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Setting-Up-Your-Local-Documentation-Environment) | Task | Clone the repository, install Git, and prepare your system for working on the documentation |
-| [Installing MkDocs](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Installing%E2%80%90MkDocs) | Task | Install and set up MkDocs locally to preview and work on the documentation |
+| [Installing MkDocs](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Installing-MkDocs) | Task | Install and set up MkDocs locally to preview and work on the documentation |
 | [Previewing Documentation Changes](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Previewing%E2%80%90Documentation%E2%80%90Changes) | Task | Run the local MkDocs server to preview and verify documentation changes in a browser before publishing |
 | [Editing Documentation Pages](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Editing%E2%80%90Documentation%E2%80%90Pages) | Task | Edit and update documentation pages in the repository using Markdown |
 | [Add Screenshots and Diagrams](https://github.com/tuntunaung/newpipe-development-documentation/wiki/Adding%E2%80%90Screenshots%E2%80%90and%E2%80%90Diagrams) | Task | Add images, screenshots, and diagrams to documentation pages to improve clarity |
