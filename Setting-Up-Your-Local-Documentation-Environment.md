@@ -1,6 +1,4 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><p>You can copy and paste the following Markdown-formatted text directly into your GitHub Wiki. This version is organized according to the <strong>Task</strong>, <strong>Concept</strong>, and <strong>Reference</strong> information types defined in the sources,.</p>
-<hr>
 <h1>Setting Up Your Local Documentation Environment</h1>
 <h2>Concept</h2>
 <p><strong>Summary</strong>
