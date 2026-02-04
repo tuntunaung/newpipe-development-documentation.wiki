@@ -1,5 +1,4 @@
 <html><body>
-<hr>
 <h1>Task: Installing MkDocs</h1>
 <p><a>← Back to Home</a>
 <a>← Previous: Setting Up Your Local Documentation Environment</a></p>
