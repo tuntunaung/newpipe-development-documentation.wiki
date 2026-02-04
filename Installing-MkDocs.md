@@ -1,102 +1,60 @@
-# Installing MkDocs
+<html><body>
+<hr>
+<h1>Task: Installing MkDocs</h1>
+<p><a>← Back to Home</a>
+<a>← Previous: Setting Up Your Local Documentation Environment</a></p>
+<h2><strong>Summary</strong></h2>
+<p>This page provides instructional information on how to <strong>install MkDocs</strong> and its dependencies. By following these steps, you will be able to build and run a local instance of the NewPipe documentation site to preview changes in real-time.</p>
+<h2><strong>Prerequisites</strong></h2>
+<p>Before performing this task, ensure you have the following <strong>knowledge and artifacts</strong>:</p>
+<ul>
+<li><strong>Python:</strong> Version 3.6 or later must be installed on your system.</li>
+<li><strong>Git:</strong> Installed and configured.</li>
+<li><strong>Repository:</strong> The <code>newpipe-development-documentation</code> repository must be cloned to your local machine.</li>
+</ul>
+<h2><strong>Steps</strong></h2>
+<p>Follow these exact steps to install the environment:</p>
+<ol>
+<li><strong>Open your terminal</strong> or command prompt.</li>
+<li><strong>Install MkDocs</strong> globally using Python’s package manager by running:
+<code>pip install mkdocs</code></li>
+<li><strong>Verify the installation</strong> to ensure the tool is recognized:
+<code>mkdocs --version</code></li>
+<li><strong>Navigate to the project folder</strong> using the command line:
+<code>cd newpipe-development-documentation</code></li>
+<li><strong>Install project-specific plugins</strong> (if a <code>requirements.txt</code> file exists) by running:
+<code>pip install -r requirements.txt</code></li>
+<li><strong>Launch the server</strong> to preview the site:
+<code>mkdocs serve</code></li>
+</ol>
+<h2><strong>Result</strong></h2>
+<p>Once you have performed these steps, MkDocs will start a local web server. You can access the documentation site by navigating to <strong><code>http://127.0.0.1:8000/</code></strong> in your web browser. The site will now automatically reload whenever you save changes to your Markdown files.</p>
+<h2><strong>Example</strong></h2>
+<p>Below is an example of the terminal output you should see when the task is performed successfully:</p>
+<pre><code>user@machine:~/newpipe-docs$ mkdocs serve
+INFO    -  Building documentation...
+INFO    -  Cleaning site directory
+INFO    -  Documentation built in 0.20 seconds
+INFO    -  [12:00:00] Serving on http://127.0.0.1:8000/
+</code></pre>
+<hr>
+<h2><strong>Reference</strong></h2>
+<p><strong>Summary</strong>
+This section provides additional reference values and troubleshooting commands for MkDocs.</p>
 
-**Topic Type:** Task  
+Command | Description
+-- | --
+mkdocs serve | Starts the local live-reload server.
+python -m mkdocs --version | Alternative command to verify installation if mkdocs is not in your PATH.
+pip install -r requirements.txt | Installs all specific plugins and themes required for this repository.
 
-[← Back to Home](Home)  
-[← Previous: Setting Up Your Local Documentation Environment](Setting-Up-Your-Local-Documentation-Environment)
 
----
-
-## Purpose
-This page explains how to **install MkDocs**, the static site generator used to build and preview the NewPipe documentation locally.
-
-After completing this task, you will be able to run the documentation site on your own computer and preview changes before submitting them.
-
----
-
-## Prerequisites
-Before starting, make sure you have completed the following:
-
-- Git is installed
-- Python 3.6 or later is installed
-- The `newpipe-development-documentation` repository is cloned locally
-
-If not, complete the previous setup steps first.
-
----
-
-## Steps
-
-### 1. Install MkDocs Using pip
-MkDocs is installed using Python’s package manager, **pip**.
-
-- Open your terminal or command prompt
-- Run the following command:
-```bash
-pip install mkdocs
-```
-
-If the installation is successful, MkDocs will be installed globally on your system.
-
----
-
-### 2. Verify MkDocs Installation
-To confirm that MkDocs is installed correctly, run:
-```bash
-mkdocs --version
-```
-
-You should see the installed MkDocs version displayed in the terminal.
-
----
-
-### 3. Install Required Plugins (If Any)
-Some documentation projects use additional MkDocs plugins.
-
-- Check the repository for a `requirements.txt` file
-- If present, install dependencies with:
-```bash
-pip install -r requirements.txt
-```
-
-This ensures your local setup matches the project’s documentation environment.
-
----
-
-### 4. Navigate to the Documentation Repository
-If you are not already inside the project folder, move into it:
-```bash
-cd newpipe-development-documentation
-```
-
----
-
-### 5. Start the Local Documentation Server
-Run the following command to preview the documentation:
-```bash
-mkdocs serve
-```
-
-MkDocs will start a local web server.
-
-- Open a browser
-- Go to: http://127.0.0.1:8000/
-
-You should now see the NewPipe documentation site running locally.
-
----
-
-## Notes / Tips
-- Keep the terminal window open while previewing the site.
-- Changes to Markdown files will automatically reload in the browser.
-- If a command is not recognized, try using:
-```bash
-python -m mkdocs --version
-```
-
----
-
-## Navigation
-- [← Back to Home](Home)  
-- [← Previous: Setting Up Your Local Documentation Environment](Setting-Up-Your-Local-Documentation-Environment)  
-- [Next: Documentation Repository Structure →](Documentation-Repository-Structure) 
+<hr>
+<h2>Navigation</h2>
+<ul>
+<li><a>← Back to Home</a></li>
+<li><a>← Previous: Setting Up Your Local Documentation Environment</a></li>
+<li><a>Next: Documentation Repository Structure →</a></li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html>
